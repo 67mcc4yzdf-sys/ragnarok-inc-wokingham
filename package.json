@@ -1,0 +1,10 @@
+{
+  "name": "ragnarok-inc-wokingham",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static premium website preview for Ragnarok Inc Wokingham.",
+  "scripts": {
+    "dev": "python3 -m http.server 5174",
+    "start": "python3 -m http.server 5174"
+  }
+}
